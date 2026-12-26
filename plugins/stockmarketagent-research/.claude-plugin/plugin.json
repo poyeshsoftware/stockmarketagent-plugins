@@ -1,6 +1,6 @@
 {
   "name": "stockmarketagent-research",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Trace financial figures to SEC filings, compare US companies and examine the assumptions behind a published equity valuation.",
   "author": {
     "name": "StockMarketAgent",
@@ -16,12 +16,6 @@
     "financial-statements"
   ],
   "displayName": "StockMarketAgent Research",
-  "mcpServers": {
-    "stockmarketagent": {
-      "type": "http",
-      "url": "https://api.stockmarketagent.ai/api/mcp"
-    }
-  },
   "license": "Apache-2.0",
   "privacyPolicyUrl": "https://stockmarketagent.ai/en/legal/privacy",
   "icon": "./assets/logo.png"

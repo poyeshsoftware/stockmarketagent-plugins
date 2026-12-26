@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "stockmarketagent": {
+      "type": "http",
+      "url": "https://api.stockmarketagent.ai/api/mcp"
+    }
+  }
+}
