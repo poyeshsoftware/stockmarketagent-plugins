@@ -21,7 +21,7 @@ The plugin connects to the hosted [StockMarketAgent MCP server](https://stockmar
 
 ## Cursor and Grok Build
 
-The Cursor catalog points to the same three skills. Its plugin manifest sets the MCP configuration path to `./.mcp.json`. The plugin is free. A StockMarketAgent account is required to fetch research. A free allowance is available. See [MCP access and limits](https://stockmarketagent.ai/en/mcp).
+The Cursor catalog points to the same three skills. Its plugin manifest uses `./stockmarketagent-research/.mcp.json` relative to the plugins folder. The plugin is free. A StockMarketAgent account is required to fetch research. A free allowance is available. See [MCP access and limits](https://stockmarketagent.ai/en/mcp).
 
 ## Use a local copy
 

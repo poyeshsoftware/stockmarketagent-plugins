@@ -5,7 +5,7 @@
       "name": "stockmarketagent-research",
       "source": {
         "source": "local",
-        "path": "./plugins/stockmarketagent-research"
+        "path": "./plugins"
       },
       "policy": {
         "installation": "AVAILABLE",

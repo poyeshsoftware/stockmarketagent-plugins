@@ -8,15 +8,9 @@ A share price changes every day. The filing behind a valuation may be months old
 | Company comparison | Compare Apple's and Microsoft's full-year operating margins. How far apart are the reporting dates? |
 | Valuation review | What could invalidate Apple's latest published valuation? Which assumptions matter most? |
 
-## Install from GitHub in Claude Code
-
-```text
-/plugin install stockmarketagent-research --marketplace poyeshsoftware/stockmarketagent-plugins
-```
-
 ## Connect your account
 
-Install the plugin in a supported client. Connect the StockMarketAgent server and sign in through the browser. Review the requested permissions before granting access. The research workflows use stock, report, screener and calculator data. They do not need private holdings or account changes.
+Connect the StockMarketAgent server and sign in through the browser. Review the requested permissions before granting access. The research workflows use stock, report, screener and calculator data. They do not need private holdings or account changes.
 
 The remote server also offers account management tools with separate permissions. Leave those permissions off for research. If you already connected the same URL, check which connection is active to avoid duplicate tools. Never paste passwords or access tokens into a conversation.
 
@@ -24,7 +18,7 @@ See [Claude setup](https://stockmarketagent.ai/en/mcp/claude), [Codex setup](htt
 
 ## Data sent when you use a tool
 
-The client sends the selected tool and its arguments to https://api.stockmarketagent.ai/api/mcp after sign-in. These can include tickers, dates, search terms, screening criteria and calculation inputs. The server returns the requested data to the client. A source link can lead to the SEC or an issuer website. The package contains instructions and configuration and runs no local scripts or hooks. See the [privacy policy](https://stockmarketagent.ai/en/legal/privacy) for how the service handles data.
+The client sends the selected tool and its arguments to the [research server](https://api.stockmarketagent.ai/api/mcp) after sign-in. These can include tickers, dates, search terms, screening criteria and calculation inputs. The server returns the requested data to the client. A source link can lead to the SEC or an issuer website. The package contains instructions and configuration and runs no local scripts or hooks. See the [privacy policy](https://stockmarketagent.ai/en/legal/privacy) for how the service handles data.
 
 ## What to check in an answer
 

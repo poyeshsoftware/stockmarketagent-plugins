@@ -1,6 +1,6 @@
 {
   "name": "stockmarketagent-research",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "description": "Trace financial figures to SEC filings, compare US companies and examine the assumptions behind a published equity valuation.",
   "author": {
     "name": "StockMarketAgent",
@@ -15,8 +15,8 @@
     "valuation",
     "financial-statements"
   ],
-  "skills": "./skills/",
-  "mcpServers": "./.mcp.json",
+  "skills": "./stockmarketagent-research/skills/",
+  "mcpServers": "./stockmarketagent-research/.mcp.json",
   "interface": {
     "displayName": "StockMarketAgent Research",
     "shortDescription": "Check filings and valuations",
@@ -38,7 +38,9 @@
       "Which assumptions could change Apple’s published valuation?"
     ],
     "brandColor": "#163C66",
-    "brandColorDark": "#DFC38A"
+    "brandColorDark": "#DFC38A",
+    "logo": "./stockmarketagent-research/.claude-plugin/icon.png",
+    "composerIcon": "./stockmarketagent-research/.claude-plugin/icon.png"
   },
   "extensions": {
     "com.openai": {
