@@ -1,0 +1,51 @@
+# StockMarketAgent plugins
+
+[StockMarketAgent Research](plugins/stockmarketagent-research/README.md) contains three research skills and client-specific connection settings for the same hosted server. The source includes catalogs for Claude Code and Codex. A catalog lists installable source packages independently of any official directory review.
+
+## Install from GitHub
+
+In Claude Code run the following command.
+
+```text
+/plugin install stockmarketagent-research --marketplace poyeshsoftware/stockmarketagent-plugins
+```
+
+In a terminal with Codex installed, add the catalog and install the plugin.
+
+```sh
+codex plugin marketplace add poyeshsoftware/stockmarketagent-plugins
+codex plugin add stockmarketagent-research@stockmarketagent
+```
+
+The plugin connects to the hosted [StockMarketAgent MCP server](https://stockmarketagent.ai/en/mcp). It requires a StockMarketAgent account. Coverage and data access vary by plan. Use the sign-in flow to choose the permissions you need.
+
+## Use a local copy
+
+From this repository root, Claude Code can load the plugin for a session.
+
+```sh
+claude --plugin-dir ./plugins/stockmarketagent-research
+```
+
+For Codex, add the local catalog and install the plugin from it.
+
+```sh
+codex plugin marketplace add "$PWD"
+codex plugin add stockmarketagent-research@stockmarketagent
+```
+
+Restart the client if needed and sign in through its OAuth flow. Choose only the permissions needed for research. Never commit credentials or browser exports to the repository.
+
+## Check the package
+
+```sh
+claude plugin validate --strict --profile directory ./plugins/stockmarketagent-research
+claude plugin validate ./.claude-plugin/marketplace.json
+codex plugin list --marketplace stockmarketagent --available
+```
+
+The workflows use the [StockMarketAgent research service](https://stockmarketagent.ai/en/mcp). See [support](https://stockmarketagent.ai/en/support) for connection help and plan limits.
+
+## License
+
+The plugin source is licensed under the [Apache License 2.0](LICENSE). The license grants no trademark rights or rights to redistribute the hosted data. [Terms of service](https://stockmarketagent.ai/en/legal/terms) and [privacy policy](https://stockmarketagent.ai/en/legal/privacy) apply to the hosted service.
