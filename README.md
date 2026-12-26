@@ -1,6 +1,6 @@
 # StockMarketAgent plugins
 
-[StockMarketAgent Research](plugins/stockmarketagent-research/README.md) contains three research skills and a shared connection to the hosted server. The source includes catalogs for Claude Code and Codex. A catalog lists installable source packages independently of any official directory review.
+[StockMarketAgent Research](plugins/stockmarketagent-research/README.md) contains three research skills and a shared connection to the hosted server. The source includes catalogs for Claude Code, Codex and Cursor. A catalog lists installable source packages independently of any official directory review.
 
 ## Install from GitHub
 
@@ -18,6 +18,10 @@ codex plugin add stockmarketagent-research@stockmarketagent
 ```
 
 The plugin connects to the hosted [StockMarketAgent MCP server](https://stockmarketagent.ai/en/mcp). It requires a StockMarketAgent account. Coverage and data access vary by plan. Use the sign-in flow to choose the permissions you need.
+
+## Cursor and Grok Build
+
+The Cursor catalog points to the same three skills. Its plugin manifest sets the MCP configuration path to `./.mcp.json`. The plugin is free. A StockMarketAgent account is required to fetch research. A free allowance is available. See [MCP access and limits](https://stockmarketagent.ai/en/mcp).
 
 ## Use a local copy
 

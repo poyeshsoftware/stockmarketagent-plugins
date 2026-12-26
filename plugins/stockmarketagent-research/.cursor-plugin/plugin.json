@@ -1,0 +1,20 @@
+{
+  "name": "stockmarketagent-research",
+  "version": "1.0.3",
+  "description": "Trace financial figures to SEC filings, compare US companies and examine the assumptions behind a published equity valuation.",
+  "author": {
+    "name": "StockMarketAgent",
+    "email": "info@stockmarketagent.ai"
+  },
+  "homepage": "https://stockmarketagent.ai/en/mcp",
+  "repository": "https://github.com/poyeshsoftware/stockmarketagent-plugins",
+  "license": "Apache-2.0",
+  "keywords": [
+    "equity-research",
+    "sec-filings",
+    "stocks",
+    "valuation",
+    "financial-statements"
+  ],
+  "mcpServers": "./.mcp.json"
+}
