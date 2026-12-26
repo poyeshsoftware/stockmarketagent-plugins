@@ -1,6 +1,6 @@
 # StockMarketAgent plugins
 
-[StockMarketAgent Research](plugins/stockmarketagent-research/README.md) contains three research skills and client-specific connection settings for the same hosted server. The source includes catalogs for Claude Code and Codex. A catalog lists installable source packages independently of any official directory review.
+[StockMarketAgent Research](plugins/stockmarketagent-research/README.md) contains three research skills and a shared connection to the hosted server. The source includes catalogs for Claude Code and Codex. A catalog lists installable source packages independently of any official directory review.
 
 ## Install from GitHub
 
