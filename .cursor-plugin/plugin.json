@@ -1,6 +1,6 @@
 {
   "name": "stockmarketagent-research",
-  "version": "1.0.4",
+  "version": "1.0.5",
   "description": "Trace financial figures to SEC filings, compare US companies and examine the assumptions behind a published equity valuation.",
   "author": {
     "name": "StockMarketAgent",
@@ -16,7 +16,7 @@
     "valuation",
     "financial-statements"
   ],
-  "mcpServers": "./stockmarketagent-research/.mcp.json",
-  "skills": "./stockmarketagent-research/skills/",
-  "logo": "./stockmarketagent-research/.claude-plugin/icon.png"
+  "mcpServers": "./plugins/stockmarketagent-research/.mcp.json",
+  "skills": "./plugins/stockmarketagent-research/skills/",
+  "logo": "./plugins/stockmarketagent-research/.claude-plugin/icon.png"
 }

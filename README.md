@@ -1,6 +1,6 @@
 # StockMarketAgent plugins
 
-[StockMarketAgent Research](plugins/stockmarketagent-research/README.md) contains three research skills and a shared connection to the hosted server. The source includes catalogs for Claude Code, Codex and Cursor. A catalog lists installable source packages independently of any official directory review.
+[StockMarketAgent Research](plugins/stockmarketagent-research/README.md) includes three skills for checking filings, comparing companies and reviewing valuations. Grok Build, Cursor, Claude Code and Codex use the same skills and hosted MCP server.
 
 ## Install from GitHub
 
@@ -21,7 +21,18 @@ The plugin connects to the hosted [StockMarketAgent MCP server](https://stockmar
 
 ## Cursor and Grok Build
 
-The Cursor catalog points to the same three skills. Its plugin manifest uses `./stockmarketagent-research/.mcp.json` relative to the plugins folder. The plugin is free. A StockMarketAgent account is required to fetch research. A free allowance is available. See [MCP access and limits](https://stockmarketagent.ai/en/mcp).
+Use the repository root as the plugin directory. The [Grok Build manifest](.cursor-plugin/plugin.json) points to the [skills](plugins/stockmarketagent-research/skills) and [MCP configuration](plugins/stockmarketagent-research/.mcp.json).
+
+After reviewing the source, install it with the Grok CLI. Run `grok inspect` to check that the plugin provides three skills and one MCP server.
+
+```sh
+grok plugin install poyeshsoftware/stockmarketagent-plugins --trust
+grok inspect
+```
+
+For local testing in the editor, place the repository under `~/.cursor/plugins/local/stockmarketagent-research/` and reload the window.
+
+Sign in to StockMarketAgent when prompted. Try asking “Find Apple's annual operating cash flow and link the filing.” The answer should identify the fiscal year, currency and source. If a filing is unavailable, the skill should say what is missing. See [free access and plan limits](https://stockmarketagent.ai/en/mcp).
 
 ## Use a local copy
 
@@ -43,6 +54,7 @@ Restart the client if needed and sign in through its OAuth flow. Choose only the
 ## Check the package
 
 ```sh
+grok plugin validate .
 claude plugin validate --strict --profile directory ./plugins/stockmarketagent-research
 claude plugin validate ./.claude-plugin/marketplace.json
 codex plugin list --marketplace stockmarketagent --available
