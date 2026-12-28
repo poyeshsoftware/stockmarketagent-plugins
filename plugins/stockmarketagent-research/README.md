@@ -24,6 +24,12 @@ The client sends the selected tool and its arguments to the [research server](ht
 
 Look for a fiscal period, a source link and the date of the estimate or quote. A disclosed result, a management forecast and a modeled value have different meanings. Availability depends on coverage, access and reporting dates. If a number cannot be reconciled, open the filing before relying on it.
 
-The plugin is for research. It does not provide personalized financial advice, execute orders or move money.
+## Ratings and conflicts of interest
+
+Each published report gives every reader the same buy, hold or sell rating. These ratings do not constitute personal investment advice. They do not reflect your finances, goals or tolerance for risk. StockMarketAgent does not execute trades.
+
+We receive no payment to promote securities or assign ratings. We do not accept sponsored coverage. Our automated research system holds no positions. People who work on StockMarketAgent may hold positions in securities we cover. We do not publish a verified register of their personal holdings.
+
+See our [editorial policy](https://stockmarketagent.ai/en/editorial-guidelines) and [investment disclaimer](https://stockmarketagent.ai/en/legal/disclaimer). The plugin cannot place orders or transfer money.
 
 [Website](https://stockmarketagent.ai/) · [Support](https://stockmarketagent.ai/en/support) · [Privacy](https://stockmarketagent.ai/en/legal/privacy) · [Terms](https://stockmarketagent.ai/en/legal/terms)

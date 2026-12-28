@@ -2,6 +2,8 @@
 
 [StockMarketAgent Research](plugins/stockmarketagent-research/README.md) includes three skills for checking filings, comparing companies and reviewing valuations. Grok Build, Cursor, Claude Code and Codex use the same skills and hosted MCP server.
 
+Read [how to interpret our ratings](plugins/stockmarketagent-research/README.md#ratings-and-conflicts-of-interest) for information about investment advice, compensation and personal holdings.
+
 ## Install from GitHub
 
 In Claude Code run the following command.
