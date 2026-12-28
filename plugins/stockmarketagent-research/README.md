@@ -12,9 +12,19 @@ A share price changes every day. The filing behind a valuation may be months old
 
 Connect the StockMarketAgent server and sign in through the browser. Review the requested permissions before granting access. The research workflows use stock, report, screener and calculator data. They do not need private holdings or account changes.
 
-The remote server also offers account management tools with separate permissions. Leave those permissions off for research. If you already connected the same URL, check which connection is active to avoid duplicate tools. Never paste passwords or access tokens into a conversation.
-
 See [Claude setup](https://stockmarketagent.ai/en/mcp/claude), [Codex setup](https://stockmarketagent.ai/en/mcp/openai-codex) and the [research tool guide](https://stockmarketagent.ai/en/mcp) for supported clients, access and quotas.
+
+## Optional account access
+
+Turn off private reads and writes at sign-in for these three research workflows. With private read access, your client can see your watchlist, portfolio, transaction history, notes, alerts, notifications, saved research and preferences.
+
+With the corresponding write permissions, the server can act on your behalf.
+
+- Add, edit or delete watchlist entries, holdings, portfolio transactions, report notes, saved screens and valuation workbooks. It can also run or copy a workbook.
+- Create, edit, pause, resume or delete alerts. Enabled alerts can send you email or push notifications.
+- Mark notifications as read or delete them. Change delivery settings, quiet hours, research preferences and whether research memory is enabled.
+
+Portfolio entries only record activity. These tools cannot trade, make payments, move money, publish your research, contact other people or grant access to your account. Review or revoke a connection in [Developer API & MCP access](https://stockmarketagent.ai/en/settings/developer). Never paste passwords or access tokens into a conversation.
 
 ## Data sent when you use a tool
 

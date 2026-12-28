@@ -2,7 +2,9 @@
 
 [StockMarketAgent Research](plugins/stockmarketagent-research/README.md) includes three skills for checking filings, comparing companies and reviewing valuations. Grok Build, Cursor, Claude Code and Codex use the same skills and hosted MCP server.
 
-Read [how to interpret our ratings](plugins/stockmarketagent-research/README.md#ratings-and-conflicts-of-interest) for information about investment advice, compensation and personal holdings.
+For research, turn off private reads and writes at sign-in. With write access the server can change or delete saved research and portfolio records, and set alerts that send notifications. Review [what the server can change](plugins/stockmarketagent-research/README.md#optional-account-access) and [how to interpret our ratings](plugins/stockmarketagent-research/README.md#ratings-and-conflicts-of-interest) before connecting.
+
+The [Claude community connector](https://claude.ai/directory/stockmarketagent) gives Claude access to the same hosted server. If you already connected it, check your client for duplicate tools.
 
 ## Install from GitHub
 
