@@ -4,7 +4,7 @@
 
 For research, turn off private reads and writes at sign-in. With write access the server can change or delete saved research and portfolio records, and set alerts that send notifications. Review [what the server can change](plugins/stockmarketagent-research/README.md#optional-account-access) and [how to interpret our ratings](plugins/stockmarketagent-research/README.md#ratings-and-conflicts-of-interest) before connecting.
 
-The [Claude community connector](https://claude.ai/directory/stockmarketagent) gives Claude access to the same hosted server. If you already connected it, check your client for duplicate tools.
+Install StockMarketAgent Research from [Claude](https://claude.ai/customize/plugins/id/1fcc4c85-df24-4b3e-aae5-64c452fe6a8b%40anthropic-plugin-directory) or the [Grok and Cursor marketplace](https://cursor.com/marketplace/stockmarketagent). Both listings include the three skills and the MCP server. If you already use the [Claude connector](https://claude.ai/directory/stockmarketagent), check for duplicate tools.
 
 ## Install from GitHub
 

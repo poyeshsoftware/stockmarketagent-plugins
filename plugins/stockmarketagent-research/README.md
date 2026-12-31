@@ -8,6 +8,14 @@ A share price changes every day. The filing behind a valuation may be months old
 | Company comparison | Compare Apple's and Microsoft's full-year operating margins. How far apart are the reporting dates? |
 | Valuation review | What could invalidate Apple's latest published valuation? Which assumptions matter most? |
 
+## Install in Claude Code
+
+In Claude Code, run this command to install all three skills and the hosted MCP server configuration.
+
+```text
+/plugin install stockmarketagent-research --marketplace poyeshsoftware/stockmarketagent-plugins
+```
+
 ## Connect your account
 
 Connect the StockMarketAgent server and sign in through the browser. Review the requested permissions before granting access. The research workflows use stock, report, screener and calculator data. They do not need private holdings or account changes.
