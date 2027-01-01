@@ -1,0 +1,32 @@
+{
+  "uid": "stockmarketagent_research",
+  "type": "app",
+  "config": {
+    "name": "StockMarketAgent Research",
+    "description": "Research a public company before a customer call. Look up filings, financial statements and dated reports in Breeze.",
+    "logo": "/app/app-logo.png",
+    "distribution": "marketplace",
+    "isUserLevel": true,
+    "auth": {
+      "type": "oauth",
+      "redirectUrls": [
+        "https://api.stockmarketagent.ai/api/v1/hubspot/callback"
+      ],
+      "requiredScopes": [
+        "oauth"
+      ],
+      "optionalScopes": [],
+      "conditionallyRequiredScopes": []
+    },
+    "permittedUrls": {
+      "fetch": [],
+      "iframe": [],
+      "img": []
+    },
+    "support": {
+      "supportEmail": "info@stockmarketagent.ai",
+      "documentationUrl": "https://stockmarketagent.ai/en/mcp",
+      "supportUrl": "https://stockmarketagent.ai/en/support"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "uid": "stockmarketagent_research_mcp",
+  "type": "mcp-server",
+  "config": {
+    "name": "StockMarketAgent Research",
+    "description": "Find a public company by ticker, check its SEC filings and earnings, and trace statements in a research report back to dated sources.",
+    "mcpUrl": "https://api.stockmarketagent.ai/api/mcp",
+    "mcpClientId": "sma_cid_E362DSpuIpqs2VJ84A-pMIC8",
+    "version": "2.0.0",
+    "requiredScopes": [
+      "stocks:read",
+      "reports:read"
+    ],
+    "logoUrl": "https://stockmarketagent.ai/brand/logomark-512-ef9d0369.png",
+    "enabled": true,
+    "websiteUrl": "https://stockmarketagent.ai/en/mcp",
+    "privacyPolicyUrl": "https://stockmarketagent.ai/en/legal/privacy"
+  }
+}

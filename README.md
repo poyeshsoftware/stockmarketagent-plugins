@@ -6,6 +6,10 @@ For research, turn off private reads and writes at sign-in. With write access th
 
 Install StockMarketAgent Research from [Claude](https://claude.ai/customize/plugins/id/1fcc4c85-df24-4b3e-aae5-64c452fe6a8b%40anthropic-plugin-directory) or the [Grok and Cursor marketplace](https://cursor.com/marketplace/stockmarketagent). Both listings include the three skills and the MCP server. If you already use the [Claude connector](https://claude.ai/directory/stockmarketagent), check for duplicate tools.
 
+## HubSpot
+
+The [HubSpot developer project](hubspot/README.md) connects Breeze to StockMarketAgent for read-only company research. It is undergoing publisher testing. See the project guide for the permissions and a sample account briefing.
+
 ## Install from GitHub
 
 In Claude Code run the following command.
