@@ -4,16 +4,20 @@ This user-level HubSpot app is in publisher testing. A Marketplace listing is pe
 
 ## Before a customer meeting
 
-Try asking Breeze, “Find Microsoft by ticker MSFT. Open its latest 10-K, give me the filing date and link, and suggest two questions about its business segments for our next call.”
+Choose **StockMarketAgent Research** as the source in Breeze. Try this request.
+
+> Use only StockMarketAgent Research. Resolve MSFT with `resolve_ticker`. Use `resolve_report_sources` with MSFT to find the Form 10-K cited in the latest published report. Give me the company name, filing date from the source title and direct SEC link. Say if you cannot verify it. Use only public company information.
+
+A report cites the evidence available when it was published. Check [EDGAR](https://www.sec.gov/edgar/search/) for later filings. The separate `get_sec_filings` index can omit filings. An empty result means the index has no matching entries.
 
 Check the company, fiscal period and filing link before using an answer. Reports are dated and can change. If a filing or report is unavailable, ask Breeze to identify what it could verify. StockMarketAgent provides general research and does not place trades or give personalized investment advice.
 
 ## Connect and disconnect
 
-1. When installation is available, start from StockMarketAgent’s HubSpot installation page. Choose your HubSpot account. HubSpot's base OAuth permission includes the primary domain and account user emails. The app requests no CRM object scopes.
-2. In HubSpot, open the connected app and find the MCP server. Choose **Connect and add**. Sign in to StockMarketAgent. Verify that only stock and report reads are checked before authorizing.
+1. If your business has a pilot invitation, [start the installation](https://api.stockmarketagent.ai/api/v1/hubspot/install). Choose an account where you can install apps and use Breeze. Review and approve access. HubSpot's base OAuth permission includes the primary domain and account user emails. The app requests no CRM object scopes.
+2. In HubSpot, open **Connected Apps** and find the StockMarketAgent Research MCP server. If it is missing, [contact support](https://stockmarketagent.ai/en/support) to confirm your portal is enabled for testing. Choose **Connect and add**. Sign in to StockMarketAgent. Verify that only stock and report reads are checked before authorizing.
 3. In Breeze, choose StockMarketAgent Research and try the example above. Supply a public company name or ticker. Keep personal contact and deal details out of company searches.
-4. To stop access, revoke the connection in StockMarketAgent’s connected applications and remove the app in HubSpot. Either service can require reconnection if a grant expires.
+4. To stop future lookups, revoke the grant in StockMarketAgent’s connected applications and [remove the app in HubSpot](https://knowledge.hubspot.com/integrations/connect-apps-to-hubspot). Removing access leaves existing Breeze conversations in HubSpot. If a grant expires, reconnect before running another lookup.
 
 ## What the connector can do
 
